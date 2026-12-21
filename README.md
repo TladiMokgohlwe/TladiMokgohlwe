@@ -9,3 +9,33 @@ Welcome to my GitHub profile!
 - 🌱 Currently learning Python, SQL, Excel, and Power BI.
 - 🔍 Interested in Data Analytics, Software Development, and Technology.
 - 📍 Based in Pretoria, South Africa.
+## 🛠️ Technical Skills
+
+### Programming & Development
+- Python
+- JavaScript
+- HTML
+- CSS
+- React
+
+### Data Analytics
+- Microsoft Excel
+- SQL
+- Power BI
+- pandas
+
+### Tools
+- Visual Studio Code
+- Git
+- GitHub
+## 📂 Projects
+
+### 📊 Data Analytics Projects
+- Student Performance Analysis
+- Data Cleaning and Exploratory Data Analysis using Python
+- Data Visualization Dashboard using Power BI
+
+### 💻 Software Development Projects
+- Goodie Nest: Party Bag Customization Website
+- Student Budget Tracker
+- Appointment Booking System
