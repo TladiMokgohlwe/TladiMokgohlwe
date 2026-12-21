@@ -39,3 +39,19 @@ Welcome to my GitHub profile!
 - Goodie Nest: Party Bag Customization Website
 - Student Budget Tracker
 - Appointment Booking System
+📚 Currently Learning
+
+* 📊 Data Analytics with Cisco
+* 📈 Data Analytics with Microsoft
+* 🐍 Python for Data Analysis
+* 📉 Data Visualization and Business Intelligence
+
+🎓 Education
+
+* BSc Information Technology
+* Richfield Graduate Institute of Technology
+* 2026 – Present
+
+🎯 Career Interests
+
+Data Analytics | Business Intelligence | Software Development
